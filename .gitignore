@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+*.log
+config.yaml
+snapshots/
+ledger-out/
+.DS_Store

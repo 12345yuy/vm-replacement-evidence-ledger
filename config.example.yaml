@@ -1,0 +1,16 @@
+# Copy to config.yaml and fill in your own values.
+# Paths below are examples. Snapshot directories can contain machine
+# state: never commit real snapshots, real boot ids or real hostnames.
+
+# Directory of pre-replacement snapshots, one file per poll (example).
+snapshot_dir: ./snapshots
+# Convergence / watchdog log to cross-check against (example).
+convergence_log: ./convergence.log
+# Where the built ledger is written (example).
+ledger_out: ./ledger-out/ledger.md
+# A replacement only counts as recovered when every tracked service
+# is healthy in the same poll (example list).
+tracked_services:
+  - service-a
+  - service-b
+  - service-c
